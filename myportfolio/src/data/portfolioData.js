@@ -93,7 +93,7 @@ export const projects = [
     image: "/projects/project1.png",
     category: "Full Stack",
     tags: ["React", "JavaScript", "NodeJS", "MongoDB", "Express", "Prime React"],
-    link: "https://videotube-9k2a.vercel.app/",
+    link: "https://videotube-git-notification-kamalsinghsijwalis-projects.vercel.app/",
     github: "https://github.com/Kamal-Singh-Sijwali/videotube/tree/dev",
     accentColor: "from-purple-500/20 via-indigo-500/10 to-transparent",
     glowColor: "rgba(139, 92, 246, 0.25)",
